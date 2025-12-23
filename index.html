@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bir Sürpriz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg" aria-hidden="true"></div>
+
+  <!-- Sürekli uçan kalpler -->
+  <div class="hearts" aria-hidden="true">
+    <span class="heart"></span><span class="heart"></span><span class="heart"></span><span class="heart"></span>
+    <span class="heart"></span><span class="heart"></span><span class="heart"></span><span class="heart"></span>
+    <span class="heart"></span><span class="heart"></span><span class="heart"></span><span class="heart"></span>
+  </div>
+
+  <!-- Kilit Ekranı -->
+  <main class="wrap" id="lockView">
+    <section class="card">
+      <div class="tag">PRIVATE</div>
+      <h1>Bu sayfa sadece <span class="hl">senin</span> için.</h1>
+      <p class="sub">Devam etmek için şifreyi gir.</p>
+
+      <form class="lock" id="lockForm">
+        <input id="pw" type="password" autocomplete="off" placeholder="Şifre" required />
+        <button type="submit">Aç</button>
+      </form>
+
+      <p class="hint" id="hint"></p>
+      <p class="tiny">İpucu: sadece ikinizin bildiği bir şey seç.</p>
+    </section>
+  </main>
+
+  <!-- İçerik -->
+  <main class="wrap hidden" id="contentView">
+    <section class="card big">
+      <header class="top">
+        <div class="badge">💌</div>
+        <h2>İyi ki doğdun <span id="name">Aşkım</span>.</h2>
+        <p class="sub2">Uzaktayım ama kalbim, bugün özellikle, yanında.</p>
+        <p class="sub2 smallLine">(Orient Kamasu'ma Kavuşma)</p>
+      </header>
+
+      <section class="letter">
+        <h3>Küçük bir mektup</h3>
+        <p>
+          Seninle birlikteyken zamanın tonu değişiyor: her şey daha sakin, daha güvenli, daha “ev” gibi.
+          Bugün doğum günün ve ben sana tek bir şey söylemek istiyorum:
+          <span class="em">iyi ki varsın.</span>
+        </p>
+        <p>
+          Birlikte güldüğümüz anlar, küçük detaylar, paylaştığımız bakışlar…
+          Ben bunları saklıyorum. Çünkü sen, hayatımda “tesadüf” gibi başlayıp “kader” gibi kalan şeysin.
+        </p>
+        <p class="sig">— <span id="from">Ben</span></p>
+      </section>
+
+      <section class="timeline">
+        <h3>Bizden 4 küçük an</h3>
+        <div class="tgrid">
+          <article class="tcard">
+            <div class="dot"></div>
+            <h4>Tanıştığımız an</h4>
+            <p>“Bu kişi farklı” dediğim o ilk his.</p>
+          </article>
+          <article class="tcard">
+            <div class="dot"></div>
+            <h4>İlk gülüş</h4>
+            <p>Sesinin içindeki o sıcaklık…</p>
+          </article>
+          <article class="tcard">
+            <div class="dot"></div>
+            <h4>Birlikte “ev” olmak</h4>
+            <p>Yanında huzur bulduğum yer.</p>
+          </article>
+          <article class="tcard">
+            <div class="dot"></div>
+            <h4>Bugün</h4>
+            <p>Yeni yaşın: daha çok güzellik, daha çok biz.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="reveal">
+        <h3>Son sürpriz</h3>
+        <p class="sub3">Butona basınca “kalp patlaması” olacak.</p>
+        <button id="surpriseBtn" class="primary" type="button">Sürprizi Aç ✨</button>
+      </section>
+
+      <footer class="foot">
+        <button id="lockBtn" class="ghost" type="button">Kilitle</button>
+        <span class="small">Bu sayfa: sadece ikinize özel.</span>
+      </footer>
+
+      <div class="glow" aria-hidden="true"></div>
+    </section>
+  </main>
+
+  <!-- Butona basınca kalp patlaması için -->
+  <canvas id="fx" aria-hidden="true"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
